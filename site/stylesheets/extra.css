@@ -117,6 +117,72 @@
   margin-top: 0.25rem;
 }
 
+.worldwide-use {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.3fr);
+  align-items: start;
+  gap: 1rem clamp(1.5rem, 4vw, 3rem);
+  padding-top: 1.6rem;
+}
+
+.md-typeset .worldwide-use h2 {
+  margin-top: 0;
+  font-size: clamp(1.35rem, 2.8vw, 2rem);
+  line-height: 1.18;
+  font-weight: 600;
+  text-wrap: balance;
+}
+
+.md-typeset .world-map {
+  --map-highlight: #9c3438;
+  color-scheme: light;
+  display: block;
+  width: 100%;
+  margin: 0;
+}
+
+[data-md-color-scheme="slate"] .world-map {
+  --map-highlight: #f1a4a2;
+  color-scheme: dark;
+}
+
+.world-map > p {
+  margin: 0;
+}
+
+.world-map > p a, .world-map img {
+  display: block;
+  cursor: zoom-in;
+}
+
+.world-map img {
+  width: 100%;
+  height: auto;
+  border-radius: 0.35rem;
+}
+
+.md-typeset .world-map figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.25rem 0.75rem;
+  max-width: none;
+  margin: 0.45rem 0 0;
+  font-size: 0.7rem;
+  font-style: normal;
+}
+
+.map-key::before {
+  content: "";
+  display: inline-block;
+  width: 0.75em;
+  height: 0.75em;
+  margin-right: 0.4em;
+  border-radius: 0.1em;
+  background: var(--map-highlight);
+}
+
 .workflow-figure {
   display: block;
   width: min(100%, 574px);
@@ -195,6 +261,10 @@
 }
 
 @media (max-width: 720px) {
+  .worldwide-use {
+    grid-template-columns: 1fr;
+  }
+
   .hero {
     grid-template-columns: 1fr;
     gap: 1rem;

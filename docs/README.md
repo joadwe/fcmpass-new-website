@@ -38,11 +38,26 @@ Two cytometers measured the same recombinant extracellular vesicles. Their distr
 </figure>
 </div>
 
-## Used by Researchers Worldwide
+<section class="worldwide-use" markdown>
+<div markdown>
 
-FCM<sub>PASS</sub> has been used by **600+ researchers across 29 countries** and demonstrated in peer-reviewed publications by the software's author in journals including *Cytometry Part A*, *Cell Reports Methods*, *Nano Letters*, and *Journal of Extracellular Vesicles*.
+## 600+ users in over 39 countries { #used-by-researchers-worldwide }
+
+FCM<sub>PASS</sub> has been used in peer-reviewed studies published in *Cytometry Part A*, *Cell Reports Methods*, *Nano Letters*, and the *Journal of Extracellular Vesicles*.
 
 [:octicons-arrow-right-24: View publications](examples/README.md)
+
+</div>
+<figure class="world-map" markdown>
+
+[![World map highlighting where FCMPASS is used, across the Americas, Europe, Africa, Asia, and Oceania.](assets/fcmpass-world-map.svg){ width="960" height="439" loading="lazy" }](assets/fcmpass-world-map.svg){ aria-label="Enlarge the map of worldwide FCMPASS use" }
+
+<figcaption>
+  <span class="map-key">FCM<sub>PASS</sub> in use</span>
+  <a href="https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-details/">Map data by Natural Earth</a>
+</figcaption>
+</figure>
+</section>
 
 ---
 
