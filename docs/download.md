@@ -4,56 +4,26 @@ hide:
   - toc
 ---
 
-# Download
+# Download FCM<sub>PASS</sub> { #download }
 
-For information on installation, registration, and login, please see the [documentation](README.md).&#x20;
+<div class="action-links installer-links" markdown>
 
-## Software access and features
+[:fontawesome-brands-windows: Download for Windows](https://win.download.fcmpass.com){ .md-button .md-button--primary data-installer="windows" }
+[:fontawesome-brands-apple: Download for Mac · Apple Silicon](https://mac.download.fcmpass.com){ .md-button .md-button--primary data-installer="macos" }
 
-!!! note
-    For full details of the end user agreement, please read our [terms of service](legal/terms-of-service.md).
-
-    If your institutional email address is not recognized please contact:[ info@fcmpass.com](mailto:info@fcmpass.com). If you are suspected of using the software outside of the [terms of service](legal/terms-of-service.md), your account may be suspended.
-
-    You can check if your email address is recognized at: [check.fcmpass.com](https://check.fcmpass.com/):
-
-=== "Free tier:"
-
-    The software can be access for free provided the following criteria are followed:
-
-    1. The software is being used within an authorized and accredited degree granting institution
-    2. The software will not be utilized for:
-        - commercial business, including research and development, marketing and sales literature, commercial white papers.
-        - fee-for-service work performed for customers outside the licencee’s institution
-        - industrial collaboration(s) whereby software outputs and data, that are not publicly available, are shared with commercial entities
-
-=== "Paid tier:"
-
-    If the software needs to be used in a way that doesn't fall within the specified 'free tier' criteria, unrestricted licenses can be purchased.
-
-    [Contact Sales :material-email:](mailto:sales@fcmpass.com){ .md-button .md-button--primary }
-
-    Paid tiers will also have access to:
-
-    * Beta-releases containing early access features
-    * Organizational management of user licenses
-    * Premium support services
-
-## Registration
-
-Please refer to the installation and registration [documentation](getting-started/registration-and-login.md) for supported platforms and login information.
-
-<div class="download-buttons" markdown>
-<div class="download-card" markdown>
-<a href="https://win.download.fcmpass.com" target="_blank">
-<img src="../assets/main-Slide1.PNG" alt="Download for Windows">
-<p>Download Windows</p>
-</a>
 </div>
-<div class="download-card" markdown>
-<a href="https://mac.download.fcmpass.com" target="_blank">
-<img src="../assets/main-Slide2.PNG" alt="Download for Apple (M-series)">
-<p>Download Mac</p>
-</a>
-</div>
-</div>
+
+Check the [system requirements](getting-started/install-requirements.md), [cytometer support](getting-started/cytometer-support.md), or your [academic email eligibility](https://check.fcmpass.com/).
+
+## Install and register { #registration }
+
+1. Extract the downloaded ZIP file and open the installer. [Windows and Mac installation guide](getting-started/installation.md).
+2. Open FCM<sub>PASS</sub> to register or sign in with your license key. [Registration and login guide](getting-started/registration-and-login.md).
+
+## Choose a license { #software-access-and-features }
+
+**Academic research.** Qualifying researchers at accredited, degree-granting institutions can register for free. If your institution is missing from the eligibility checker, [contact support](mailto:info@fcmpass.com).
+
+**Commercial and external fee-for-service work.** You need a paid license to perform work for an external client for a fee, including work billed through a qualifying academic institution. [See pricing and request a quote](pricing.md).
+
+See the [academic eligibility criteria](pricing.md#academic-license) and [terms of service](legal/terms-of-service.md) for permitted uses.

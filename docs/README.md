@@ -5,25 +5,44 @@ hide:
 ---
 
 <div class="hero" markdown>
+<div class="hero-copy" markdown>
 
-# Standardize Your Small Particle Flow Cytometry
+# Compare small‑particle measurements across flow cytometers
 
-FCM<sub>PASS</sub> is a comprehensive software for **cataloguing**, **optimizing**, **calibrating**, and **reporting** small particle flow cytometry data — improving rigor and reproducibility across instruments and laboratories.
+FCM<sub>PASS</sub> calibrates fluorescence and light scatter in your FCS files so you can compare measurements in standard units and share how they were obtained.
 
-<div class="hero-buttons" markdown>
-[Download :material-download:](download.md){ .md-button .md-button--primary }
-[Pricing :material-currency-usd:](pricing.md){ .md-button }
-</div>
+<div class="action-links" markdown>
 
-</div>
-
-<div class="hero-image" markdown>
-
-![FCMpass Workflow](assets/main-Workflow.png)
-
-<figcaption>Data adapted from: Cook et al., 2023, Cell Reports Methods 3, 100664. <a href="https://doi.org/10.1016/j.crmeth.2023.100664">DOI: 10.1016/j.crmeth.2023.100664</a></figcaption>
+[Download software](download.md){ .md-button .md-button--primary }
+[Check my cytometer](getting-started/cytometer-support.md){ .md-button }
 
 </div>
+
+Free for qualifying academic research. [View commercial pricing](pricing.md).
+
+</div>
+<figure class="calibration-example" markdown>
+
+<div class="calibration-headings">
+  <strong>Before calibration</strong>
+  <strong>After calibration</strong>
+</div>
+
+[![Aurora (ESP), solid red, and CytoFLEX S, dotted black. The fluorescence peaks (top) and light scatter peaks (bottom) differ in arbitrary units on the left and nearly coincide in calibrated units on the right.](assets/cook-2023-cross-instrument-calibration.png){ width="924" height="888" }](assets/cook-2023-cross-instrument-calibration.png){ aria-label="Enlarge the cross-instrument calibration plots" }
+
+<figcaption markdown>
+Two cytometers measured the same recombinant extracellular vesicles. Their distributions agree more closely after calibration to EGFP MESF for fluorescence and to diameter (nm) for light scatter.
+
+[Cook et al., *Cell Reports Methods* (2023), Figure 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC10753385/figure/fig2/)
+</figcaption>
+</figure>
+</div>
+
+## Used by Researchers Worldwide
+
+FCM<sub>PASS</sub> has been used by **600+ researchers across 29 countries** and demonstrated in peer-reviewed publications by the software's author in journals including *Cytometry Part A*, *Cell Reports Methods*, *Nano Letters*, and *Journal of Extracellular Vesicles*.
+
+[:octicons-arrow-right-24: View publications](examples/README.md)
 
 ---
 
@@ -67,19 +86,17 @@ FCM<sub>PASS</sub> is a comprehensive software for **cataloguing**, **optimizing
 
 ---
 
-## Used by Researchers Worldwide
+??? info "View the full calibration workflow"
 
-FCM<sub>PASS</sub> has been used by **600+ researchers across 29 countries** and demonstrated in peer-reviewed publications by the software's author in journals including *Cytometry Part A*, *Cell Reports Methods*, *Nano Letters*, and *Journal of Extracellular Vesicles*.
+    ![Workflow for optimizing, calibrating and comparing small-particle measurements across instruments.](assets/main-Workflow.png){ .workflow-figure loading=lazy }
 
-[:octicons-arrow-right-24: View publications](examples/README.md)
-
----
+    Adapted from [Cook et al., *Cell Reports Methods* (2023)](https://doi.org/10.1016/j.crmeth.2023.100664).
 
 ## Supported Cytometer Platforms
 
 FCM<sub>PASS</sub> works with instruments from leading manufacturers:
 
-**Agilent** · **Beckman Coulter** · **Waters (formerly Becton Dickinson)** · **Cytek Biosciences** · **nanofcm** · **Sony Biosciences** · **ThermoFisher Scientific**
+**Agilent** · **Beckman Coulter** · **Waters (formerly Becton Dickinson)** · **Cytek Biosciences** · **NanoFCM** · **Sony Biosciences** · **Thermo Fisher Scientific**
 
 [:octicons-arrow-right-24: Full cytometer list](getting-started/cytometer-support.md)
 
@@ -93,7 +110,7 @@ FCM<sub>PASS</sub> works with instruments from leading manufacturers:
 
     ---
 
-    Available for Windows and macOS (Apple Silicon). Free for qualifying academic institutions.
+    Available for Windows and macOS (Apple Silicon). Free for qualifying academic research.
 
     [:octicons-arrow-right-24: Download](download.md)
 

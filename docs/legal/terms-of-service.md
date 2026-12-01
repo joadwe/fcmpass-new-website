@@ -1,34 +1,40 @@
 # Terms of service
 
+**Licence version 2026-11-30.1** · Revised 30 November 2026
+
 ## 1 GRANT AND SCOPE OF LICENCE
 
-1.1. A licence will be granted either by:
+1.1. Each individual licence term begins as soon as the Supplier grants the licence to the user. Condition 1.1.4 sets the start date for all seats in a site licence.
 
-1.1.1. In consideration of the Fee paid by the Customer to the Supplier, receipt of which the Supplier hereby acknowledges, the Supplier grants to the Customer a non-exclusive licence for a term of one (1) year from the date of activation to use the Software; OR
+1.1.1. A paid business licence permits the Customer to use the Software for 365 days, subject to payment of the Fee and the conditions in this Licence.
 
-1.1.2. If registering from an authorised and accredited degree-granting institution, the Supplier grants to the Customer a non-exclusive licence for a term of one (1) year from the date of activation (an “Academic Licence”).
+1.1.2. If the Customer registers from an authorised and accredited degree-granting institution, the Supplier grants to the Customer a non-exclusive licence for qualifying academic research under Condition 1.4 for a term of one (1) year (an “Academic Licence”).
 
-1.1.3. In consideration of a time-limited evaluation grant, the Supplier grants to the Customer a non-exclusive licence for a term of thirty (30) days from the date of activation to use the Software for evaluation purposes only (a “Demo Licence”).
+1.1.3. The Supplier may grant the Customer a non-exclusive licence to use the Software for evaluation purposes only for thirty (30) days (a “Demo Licence”).
+
+1.1.4. For a paid site licence, all seats activate together when the Supplier grants the site licence to the Customer’s designated user (the site administrator). All seats share the same 365-day term and expiry date, including seats allocated later.
 
 1.2. By using the Software you agree to abide by the terms of this Licence. Subject to those terms, we grant to you a non-exclusive, non-transferable licence to use the Software and the Documents on the terms of this Licence.
 
 1.3. Licences purchased for a fee under Condition 1.1.1 (paid business licences) may:
 
-1.3.1. download, install and use the Software for your internal business purposes only on two computers;
+1.3.1. download, install and use the Software for your internal business purposes or to perform fee-for-service work for external clients and deliver the resulting analyses to them. Each licensed user may use one active computer and has one deactivation per licence term to move the activation to another computer.
 
 1.3.2. receive and use any free update of the Software incorporating “patches” and corrections of errors as may be provided by us from time to time; and
 
 1.3.3. use any Documents in support of the use permitted under Condition 1.2 and make copies of the Documents as are reasonably necessary for its lawful use.
 
+1.3.4. The site administrator may allocate each site licence seat to an individual user once. An allocated seat cannot be withdrawn or reassigned to another user. Device deactivation under Condition 1.3.1 allows the same user to move to a different computer.
+
 1.4. Licences provided for free under Condition 1.1.2 (Academic Licences) may:
 
-1.4.1. download, install and use the Software for your academic research purposes only on up to two computers;
+1.4.1. download, install and use the Software for your academic research purposes only on up to two active computers, with two deactivations per licence term to move activations to other computers;
 
 1.4.2. not use the Software for the purpose of:
 
   1.4.2.1. commercial use, including research and development, marketing and sales literature, commercial white papers;
 
-  1.4.2.2. fee-for-service work performed for customers outside the licensee’s institution;
+  1.4.2.2. any fee-for-service work for a client outside your institution. Such work requires a paid business licence whether the client contracts with you directly or through your institution, including when the client is another academic institution.
 
   1.4.2.3. industrial collaboration(s) whereby Software outputs and data that are not publicly available are shared with commercial entities;
 
@@ -64,7 +70,7 @@
 
 2.2. All sales are final. The Customer acknowledges that once the payment is made, it is non-refundable, even if the Software is returned or the licence is terminated for any reason before its expiry date, **except to the extent that a refund is required by applicable law**.
 
-2.3. All purchased licences activate immediately from the purchase date and are valid for a period of 365 days.
+2.3. Condition 1.1 sets the start and duration of paid individual and site licences.
 
 ## 3 RESTRICTIONS
 
@@ -98,9 +104,11 @@
 
 ## 4 INTELLECTUAL PROPERTY RIGHTS
 
-4.1. You acknowledge that all intellectual property rights in the Software and the Documents anywhere in the world belong to us, that rights in the Software are licenced (not sold) to you, and that you have no rights in, or to, the Software or the Documents other than the right to use them in accordance with the terms of this Licence.
+4.1. The Supplier owns the intellectual property rights in the Software and its accompanying documentation (the “Documents”). This Licence grants you the right to use the Software and Documents on the terms set out here.
 
 4.2. You acknowledge that you have no right to have access to the Software in source code form.
+
+4.3. As between the Supplier and the end user, the end user owns all data they import, generate or export using the Software, including calibrated FCS files, reports and exported figures. This ownership applies to every licence type. Conditions 1.3 to 1.5 govern the permitted uses of the Software and its outputs, including the publication restriction for a Demo Licence.
 
 ## 5 LIMITED WARRANTY
 
@@ -126,7 +134,7 @@ for a period of 90 days from the date of your installation of the Software (the 
 
 6.1. You acknowledge that the Software has not been developed to meet your individual requirements, including any particular cybersecurity requirements you might be subject to under law or otherwise, and that it is therefore your responsibility to ensure that the facilities and functions of the Software as described in the Documents meet your requirements.
 
-6.2. For paid licences, we only supply the Software and Documents for internal use by your business, and you agree not to use the Software or Documents for any re-sale purposes. Free Academic Licences and Demo Licences are supplied solely for academic research or evaluation purposes in accordance with Conditions 1.4 and 1.5.
+6.2. A paid business licence permits the uses described in Condition 1.3. You may not resell the Software or Documents. Free Academic Licences and Demo Licences are supplied solely for academic research or evaluation purposes in accordance with Conditions 1.4 and 1.5.
 
 6.3. We shall not in any circumstances whatever be liable to you, whether in contract, tort (including negligence), breach of statutory duty, or otherwise, arising under or in connection with the Licence for:
 
@@ -166,9 +174,11 @@ for a period of 90 days from the date of your installation of the Software (the 
 
 7.2.3. you must immediately and permanently delete or remove the Software from all computer equipment in your possession, and immediately destroy or return to us (at our option) all copies of the Software and Documents then in your possession, custody or control and, in the case of destruction, certify to us that you have done so.
 
+7.3. End users retain ownership of their data and outputs under Condition 4.3 and may keep their copies after expiry or termination of any licence.
+
 ## 8 COMMUNICATIONS BETWEEN US
 
-8.1. We may update the terms of this Licence at any time on notice to you in accordance with this Condition 8. Your continued use of the Software and Documents following the deemed receipt and service of the notice under Condition 8.3 shall constitute your acceptance of the terms of this Licence, as varied. If you do not wish to accept the terms of the Licence (as varied) you must immediately stop using and accessing the Software and Documents on the deemed receipt and service of the notice.
+8.1. We may update this Licence by giving notice under this Condition 8. Each revision will carry a version identifier and revision date. The notice will identify the version and its effective date. The revised terms take effect on that date or, if later, when notice is deemed received under Condition 8.3. Continued use of the Software or Documents after the revised terms take effect constitutes acceptance. If you decline the revised terms, you must stop using the Software and Documents when those terms take effect.
 
 8.2. If we have to contact you, we will do so by the email provided in accordance with your registration of the Software.
 

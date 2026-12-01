@@ -6,141 +6,63 @@ hide:
 
 # Pricing
 
-FCM<sub>PASS</sub> offers flexible licensing designed for both academic researchers and commercial organizations.
+Choose a license for your research or a plan for your team. All plans include the full calibration, optimization and reporting software.
 
-## Plans
+## Annual plans { #plans }
 
-<div class="pricing-scroll">
-<table class="pricing-unified">
-  <thead>
-    <tr>
-      <th></th>
-      <th colspan="2" class="individual-header">Individual</th>
-      <th colspan="3" class="site-header">Site</th>
-    </tr>
-    <tr>
-      <th></th>
-      <th>Academic</th>
-      <th>Single User</th>
-      <th>Small</th>
-      <th>Medium</th>
-      <th>Large</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>Users</strong></td>
-      <td class="individual-col">1</td>
-      <td class="individual-col">1</td>
-      <td class="site-col">5</td>
-      <td class="site-col">25</td>
-      <td class="site-col">50</td>
-    </tr>
-    <tr>
-      <td><strong>Price</strong></td>
-      <td class="individual-col">Free</td>
-      <td class="individual-col">£1,250 / year</td>
-      <td class="site-col">£5,000 / year</td>
-      <td class="site-col">£15,000 / year</td>
-      <td class="site-col">£25,000 / year</td>
-    </tr>
-    <tr>
-      <td><strong>Price per license</strong></td>
-      <td class="individual-col">Free</td>
-      <td class="individual-col">£1,250</td>
-      <td class="site-col">£1,000</td>
-      <td class="site-col">£600</td>
-      <td class="site-col">£500</td>
-    </tr>
-    <tr>
-      <td><strong>License duration</strong></td>
-      <td class="individual-col">1 year (renewable)</td>
-      <td class="individual-col">1 year (renewable)</td>
-      <td class="site-col">1 year (renewable)</td>
-      <td class="site-col">1 year (renewable)</td>
-      <td class="site-col">1 year (renewable)</td>
-    </tr>
-    <tr>
-      <td><strong>Devices</strong></td>
-      <td class="individual-col">Up to 2 computers</td>
-      <td class="individual-col">Up to 2 computers</td>
-      <td class="site-col">Up to 2 per user</td>
-      <td class="site-col">Up to 2 per user</td>
-      <td class="site-col">Up to 2 per user</td>
-    </tr>
-    <tr>
-      <td><strong>User allocation management</strong></td>
-      <td class="individual-col"><span class="cross">✗</span></td>
-      <td class="individual-col"><span class="cross">✗</span></td>
-      <td class="site-col"><span class="tick">✓</span></td>
-      <td class="site-col"><span class="tick">✓</span></td>
-      <td class="site-col"><span class="tick">✓</span></td>
-    </tr>
-    <tr>
-      <td><strong>All software features</strong></td>
-      <td class="individual-col"><span class="tick">✓</span></td>
-      <td class="individual-col"><span class="tick">✓</span></td>
-      <td class="site-col"><span class="tick">✓</span></td>
-      <td class="site-col"><span class="tick">✓</span></td>
-      <td class="site-col"><span class="tick">✓</span></td>
-    </tr>
-    <tr>
-      <td><strong>Beta-release early access</strong></td>
-      <td class="individual-col"><span class="cross">✗</span></td>
-      <td class="individual-col"><span class="tick">✓</span></td>
-      <td class="site-col"><span class="tick">✓</span></td>
-      <td class="site-col"><span class="tick">✓</span></td>
-      <td class="site-col"><span class="tick">✓</span></td>
-    </tr>
-    <tr>
-      <td><strong>Premium support</strong></td>
-      <td class="individual-col"><span class="cross">✗</span></td>
-      <td class="individual-col"><span class="tick">✓</span></td>
-      <td class="site-col"><span class="tick">✓</span></td>
-      <td class="site-col"><span class="tick">✓</span></td>
-      <td class="site-col"><span class="tick">✓</span></td>
-    </tr>
-    <tr>
-      <td><strong>Commercial &amp; fee-for-service use</strong></td>
-      <td class="individual-col"><span class="cross">✗</span></td>
-      <td class="individual-col"><span class="tick">✓</span></td>
-      <td class="site-col"><span class="tick">✓</span></td>
-      <td class="site-col"><span class="tick">✓</span></td>
-      <td class="site-col"><span class="tick">✓</span></td>
-    </tr>
-  </tbody>
-</table>
-</div>
+Prices are in GBP and exclude applicable taxes.
 
-All licenses include 2 deactivations per license term, allowing you to transfer your activation to a different computer.
+<ul class="license-plans">
+  <li>
+    <div><strong>Academic</strong><span>1 academic researcher</span></div>
+    <div><strong>Free</strong><span>Qualifying academic research</span></div>
+    <a href="https://check.fcmpass.com/">Check academic eligibility</a>
+  </li>
+  <li>
+    <div><strong>Single User</strong><span>1 commercial user</span></div>
+    <div><strong>£1,250 / year</strong></div>
+    <a href="mailto:sales@fcmpass.com?subject=FCMPASS%20website%20quote%20-%20Single%20User" data-quote-plan="single_user" aria-label="Request a quote for Single User">Request a quote</a>
+  </li>
+  <li>
+    <div><strong>Small Site</strong><span>5 users</span></div>
+    <div><strong>£5,000 / year</strong><span>£1,000 per user</span></div>
+    <a href="mailto:sales@fcmpass.com?subject=FCMPASS%20website%20quote%20-%20Small%20Site%20%285%20users%29" data-quote-plan="small_site" aria-label="Request a quote for Small Site">Request a quote</a>
+  </li>
+  <li>
+    <div><strong>Medium Site</strong><span>25 users</span></div>
+    <div><strong>£15,000 / year</strong><span>£600 per user</span></div>
+    <a href="mailto:sales@fcmpass.com?subject=FCMPASS%20website%20quote%20-%20Medium%20Site%20%2825%20users%29" data-quote-plan="medium_site" aria-label="Request a quote for Medium Site">Request a quote</a>
+  </li>
+  <li>
+    <div><strong>Large Site</strong><span>50 users</span></div>
+    <div><strong>£25,000 / year</strong><span>£500 per user</span></div>
+    <a href="mailto:sales@fcmpass.com?subject=FCMPASS%20website%20quote%20-%20Large%20Site%20%2850%20users%29" data-quote-plan="large_site" aria-label="Request a quote for Large Site">Request a quote</a>
+  </li>
+</ul>
 
-All prices are in GBP and exclude applicable taxes.
+To assess FCM<sub>PASS</sub> before purchasing, [request a 30-day evaluation](mailto:sales@fcmpass.com?subject=FCMPASS%20website%20evaluation%20-%2030%20days){ data-evaluation="" }. Sales can confirm availability for your organization.
 
----
+## Academic license
 
-## Academic License
+The free license covers qualifying academic research at authorized, accredited, degree-granting institutions. **Any fee-for-service work for a client outside your institution requires a paid license.** This includes consulting directly for a client and work billed through a university core facility, even when the client is another university.
 
-The software is available for **free** to users at authorized and accredited degree-granting institutions, provided the software is used solely for academic research purposes. Academic licenses **may not** be used for:
+A paid license is also required for commercial work or industrial collaborations where you share nonpublic outputs with commercial entities. If the eligibility checker doesn't recognize your institution, [contact support](mailto:info@fcmpass.com).
 
-- Commercial business, including R&D, marketing, or sales literature
-- Fee-for-service work performed for customers outside the licensee's institution
-- Industrial collaborations where software outputs are shared with commercial entities
+## Commercial licenses
 
-!!! tip "Check your eligibility"
-    You can verify whether your institutional email address is recognized at [check.fcmpass.com](https://check.fcmpass.com/){ target="_blank" }. If your email is not recognized, contact [info@fcmpass.com](mailto:info@fcmpass.com).
+Paid licenses cover commercial and fee-for-service work and include premium support and early access to beta releases.
 
----
+**Site licenses.** All seats activate when we grant the site license to your designated administrator. For example, all 25 seats in a Medium Site plan share the same start and expiry dates, even if the administrator allocates some seats later. Each seat can be assigned once. Once assigned, it cannot be withdrawn or reassigned to another user.
 
-## Commercial Licenses
+## License details
 
-If your use case falls outside the academic free tier — including commercial R&D, fee-for-service work, or industrial collaborations — a paid license is required. Please contact our sales team.
+Academic licenses last one year from grant, paid licenses last 365 days from grant, and evaluations last 30 days from grant. Academic and paid licenses can be renewed.
 
-<div class="cta-buttons" markdown>
+| License | Active computers | Deactivations per term |
+| --- | --- | --- |
+| Academic | Up to 2, with one in use at a time | 2 |
+| Paid individual or site | 1 per licensed user | 1 per licensed user |
 
-[Contact Sales :material-email:](mailto:sales@fcmpass.com){ .md-button .md-button--primary }
+Deactivating a computer lets the same user move to a new one.
 
-</div>
-
----
-
-For full details of the end user agreement, please read our [terms of service](legal/terms-of-service.md).
+See the [terms of service](legal/terms-of-service.md) for full license conditions.

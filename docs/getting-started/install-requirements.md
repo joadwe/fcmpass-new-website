@@ -1,41 +1,21 @@
-# Install Requirements
+# Install requirements
 
-## **Computer**
+## Operating system and processor
 
-### **Operating system:**&#x20;
-
-=== "Windows"
-
-    * Windows 11
-    * Windows 10 (version 21H2 or higher)
-
-=== "MacOS"
-
-    * macOS Sonoma (14)&#x20;
-    * macOS Ventura (13)&#x20;
-    * macOS Monterey (12.6) [Will not be supported in 2025]
-
-### Processor
+The current installers use MATLAB Runtime R2025b.
 
 === "Windows"
 
-    * **Minimum:** Any Intel or AMD x86-64 processor with two or more cores&#x20;
-    * **Recommended:** Any Intel or AMD x86-64 processor with four or more cores and AVX2 instruction set support
+    Windows 11 (23H2 or later) or Windows 10 (22H2), with a 64-bit Intel or AMD processor and at least two cores. Four cores with AVX2 support are recommended. [Windows runtime requirements](https://www.mathworks.com/content/dam/mathworks/mathworks-dot-com/support/sysreq/files/system-requirements-release-2025b-windows.pdf).
 
-=== "MacOS"
+=== "macOS"
 
-    * Apple Silicon Minimum: Any M-series chip
+    An Apple Silicon Mac (M-series). The runtime supports macOS Sonoma (14), Sequoia (15), and Tahoe (26). [Mac runtime requirements](https://www.mathworks.com/content/dam/mathworks/mathworks-dot-com/support/sysreq/files/system-requirements-release-2025b-macintosh.pdf).
 
-### RAM
+## Memory and storage
 
-* **Minimum**: 8 GB&#x20;
-* **Recommended**: 16 GB
+Allow at least **8 GB of RAM** and **10 GB of disk space**. We recommend 16 GB of RAM and an SSD.
 
-### Storage
+## Connectivity
 
-* 10GB [An SSD is strongly recommended]
-
-### Connectivity
-
-* In order to login to the licensing server, FCM<sub>PASS</sub> will require internet access to the Cryptlex IP address in found here: [https://docs.cryptlex.com/node-locked-licenses/proxies-and-firewall](https://docs.cryptlex.com/node-locked-licenses/proxies-and-firewall)
-
+The installer needs internet access to download the runtime. FCM<sub>PASS</sub> also needs to reach the licensing server when you sign in. [Licensing proxy and firewall settings](https://docs.cryptlex.com/node-locked-licenses/proxies-and-firewall).

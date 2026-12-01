@@ -1,41 +1,99 @@
+---
+hide:
+  - toc
+---
+
 # Supported cytometers
 
-Below you can find the cytometers that we currently support. If your cytometer is missing please email us at [info@fcmpass.com](mailto:info@fcmpass.com) with an example .fcs file and we'd be happy to add support. 
+<div id="cytometer-filter" hidden>
+  <label for="cytometer-query">Find a manufacturer or model</label>
+  <input type="search" id="cytometer-query" placeholder="e.g. Cytek Aurora" aria-controls="cytometer-list" autocomplete="off">
+  <p id="cytometer-results" role="status"></p>
+</div>
 
-??? info "Agilent"
-    * Novocyte
-    * NovoCyte Quanteon
-    * NovoCyte Opteon
+<div id="cytometer-list" markdown>
+<section markdown>
 
-??? info "Beckman Coulter"
-    * Astrios
-    * CytoFLEX (S, LX)
-    * CytoFLEX SRT
-    * CytoFLEX Nano
-    * DxFLEX
+## Agilent
 
-??? info "Waters (formerly Becton Dickinson)"
-    * FACS Aria (I, II, II)
-    * FACS Canto (I, II)
-    * FACS Discover (A7, A8, S8)
-    * FACS Melody
-    * FACS Symphony (A1, A3, A5)
-    * FACS Verse
-    * Influx
-    * LSR Fortessa
+- NovoCyte
+- NovoCyte Quanteon
+- NovoCyte Opteon
 
-??? info "Cytek Biosciences"
-    * Aurora
-    * CellStream
-    * Imagestream
-    * Northern Lights
+</section>
+<section markdown>
 
-??? info "nanofcm"
-    * Flow NanoAnalyzer
+## Beckman Coulter
 
-??? info "Sony Biosciences"
-    * ID7000
+- Astrios
+- CytoFLEX
+- CytoFLEX S
+- CytoFLEX LX
+- CytoFLEX SRT
+- CytoFLEX nano
+- CytoFLEX mosaic
+- DxFLEX
 
-??? info "ThermoFisher Scientific"
-    * Attune
-    * Bigfoot
+</section>
+<section markdown>
+
+## Waters (formerly BD / Becton Dickinson)
+
+- FACSAria I
+- FACSAria II
+- FACSAria III
+- FACSCanto I
+- FACSCanto II
+- FACSDiscover A7
+- FACSDiscover A8
+- FACSDiscover S8
+- FACSMelody
+- FACSymphony A1
+- FACSymphony A3
+- FACSymphony A5
+- FACSVerse
+- Influx
+- LSRFortessa
+
+</section>
+<section markdown>
+
+## Cytek Biosciences
+
+- Aurora
+- CellStream
+- ImageStream
+- Northern Lights
+
+</section>
+<section markdown>
+
+## NanoFCM
+
+- Flow NanoAnalyzer
+
+</section>
+<section markdown>
+
+## Sony Biosciences
+
+- ID7000
+
+</section>
+<section markdown>
+
+## Thermo Fisher Scientific
+
+- Attune
+- Bigfoot
+
+</section>
+</div>
+
+## Using another cytometer?
+
+For Apogee instruments, the [v5.0.16 release notes](../changelog.md#v5016) document FCS file handling. To check a specific Apogee or other unlisted model, email us the manufacturer, model and an example FCS file.
+
+[Request instrument support](mailto:info@fcmpass.com?subject=FCMPASS%20instrument%20support){ .md-button }
+
+<script src="../../assets/cytometer-search.js" defer></script>

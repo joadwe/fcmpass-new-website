@@ -2,14 +2,14 @@
 
 === "Register"
 
-    <figure><img src="../assets/Registration 3.png" alt="" width="375"><figcaption></figcaption></figure>
+    ![Registration form](../assets/Registration%203.png){ width="375" }
 
     !!! note
         Only recognized non-profit academic email addresses will automatically be given access to the software. If you work in an academic institution and your email address is not recognized please contact: [info@fcmpass.com](mailto:info@fcmpass.com).
 
         You can check if your email address is recognized at: [check.fcmpass.com](https://check.fcmpass.com/).
 
-        If you work outside of an academic institution and would like to access the software, you will need to purchase a software license. Please contact [sales@fcmpass.com](mailto:sales@fcmpass.com) or visit our [pricing page](../pricing.md).&#x20;
+        You need a paid license for commercial use or any fee-for-service work for clients outside your institution, even if your academic email is recognized. If you work outside a qualifying academic institution, contact [sales@fcmpass.com](mailto:sales@fcmpass.com) or see [pricing](../pricing.md) for access options.
 
         If you are suspected of registering your account using an alumni email address and using the software within a non-degree granting organization without a valid license, your account may be suspended.
 
@@ -21,7 +21,7 @@
 
     1. If you have previously registered, input you registration email, password, and serial number that was emailed to you.
 
-    <figure><img src="../assets/Registration 4.png" alt="" width="375"><figcaption></figcaption></figure>
+    ![Sign-in form with email, password and license key](../assets/Registration%204.png){ width="375" }
 
     !!! note
         Your license key will be emailed to the registered address from info@fcmpass.com. If you do not receive an email, check it is not in your 'Junk' folder. Otherwise, reach out to us at info@fcmpass.com.
