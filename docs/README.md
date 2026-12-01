@@ -54,7 +54,6 @@ FCM<sub>PASS</sub> has been used in peer-reviewed studies published in *Cytometr
 
 <figcaption>
   <span class="map-key">FCM<sub>PASS</sub> in use</span>
-  <a href="https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-details/">Map data by Natural Earth</a>
 </figcaption>
 </figure>
 </section>
